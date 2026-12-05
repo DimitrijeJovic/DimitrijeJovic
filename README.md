@@ -13,6 +13,9 @@ Junior software engineer based in Niš, Serbia, focused on building reliable web
 
 ## Selected projects
 
+**[SubPulse](https://github.com/DimitrijeJovic/SubPulse)** · Flutter, Dart, SQLite (SQLCipher), Kotlin, Win32 C++  
+Offline-first subscription and monthly bill tracker for Android and Windows built from a single codebase. Uses a locally encrypted SQLite database (AES-256 via SQLite3MultipleCiphers), Android Keystore and Windows DPAPI key storage, Argon2id PIN lock, multi-currency conversion (EUR, USD, RSD), local reminders, an interactive Android home-screen widget and encrypted `.subvault` backups. Covered by 402 automated unit, widget and migration tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
+
 **[AIspit](https://github.com/DimitrijeJovic/aispit-academic-platform)** · Python, Flask, MySQL · bachelor's thesis  
 Online exam and assignment-submission platform, designed and developed for my bachelor's thesis. Four user roles (administrator, professor, assistant, student), a Flask application split into four role-based modules, and a normalised 23-table MySQL schema. Deployed and publicly accessible, but not currently in active use. The repository contains the documentation, database design and screenshots; the source code is not published.
 
@@ -29,11 +32,12 @@ Educational fan-made restoration of a discontinued Flash game, started from a co
 
 | Area | Technologies |
 |---|---|
-| Languages | C#, Python, SQL, JavaScript, TypeScript |
+| Languages | C#, Python, Dart, SQL, JavaScript, TypeScript |
 | Backend | ASP.NET Core Web API, Entity Framework Core, Flask, REST, JWT |
-| Databases | MySQL, relational schema design, transactions |
+| Databases | MySQL, SQLite (SQLCipher), relational schema design, transactions |
 | Frontend | Vue 3, HTML, CSS, Jinja2, Bootstrap |
-| Testing | xUnit, Python unittest, Node.js test runner, integration testing with MySQL |
+| Mobile & Desktop | Flutter (Android, Windows), Riverpod, Kotlin, Win32 C++ |
+| Testing | xUnit, Python unittest, Flutter test, Node.js test runner, integration testing with MySQL |
 | Tools | Git, GitHub, Swagger / OpenAPI |
 
 Also studied during coursework: C and Java.
