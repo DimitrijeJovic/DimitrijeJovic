@@ -13,8 +13,8 @@ Junior software engineer based in Niš, Serbia, focused on building reliable web
 
 ## Selected projects
 
-**[SubPulse](https://github.com/DimitrijeJovic/SubPulse)** · Flutter, Dart, SQLite (SQLCipher), Kotlin, Win32 C++  
-Offline-first subscription and monthly bill tracker for Android and Windows built from a single codebase. Uses a locally encrypted SQLite database (AES-256 via SQLite3MultipleCiphers), Android Keystore and Windows DPAPI key storage, Argon2id PIN lock, multi-currency conversion (EUR, USD, RSD), local reminders, an interactive Android home-screen widget and encrypted `.subvault` backups. Covered by 402 automated unit, widget and migration tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
+**[Roknik](https://github.com/DimitrijeJovic/SubPulse)** *(formerly SubPulse)* · Flutter, Dart, SQLite (SQLCipher), Kotlin, Win32 C++, Cloudflare Workers  
+Offline-first tracker for subscriptions, variable monthly bills, and custom reminders on Android (`arm64-v8a`) and Windows built from a single codebase. Uses a locally encrypted SQLite database (AES-256 via SQLite3MultipleCiphers) with 6 tested schema versions, Android Keystore and Windows DPAPI key storage, Argon2id PIN lock, multi-currency conversion (EUR, USD, RSD), early payment tracking, custom category filters, a 175-service catalog, native 60/120 Hz Android support, encrypted `.subvault` backups, and a private Cloudflare Workers, R2, and D1 update and feedback pipeline with SHA-256 verification. Covered by 413 automated unit, widget, cryptography, and migration tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
 
 **[AIspit](https://github.com/DimitrijeJovic/aispit-academic-platform)** · Python, Flask, MySQL · bachelor's thesis  
 Online exam and assignment-submission platform, designed and developed for my bachelor's thesis. Four user roles (administrator, professor, assistant, student), a Flask application split into four role-based modules, and a normalised 23-table MySQL schema. Deployed and publicly accessible, but not currently in active use. The repository contains the documentation, database design and screenshots; the source code is not published.
@@ -33,8 +33,8 @@ Educational fan-made restoration of a discontinued Flash game, started from a co
 | Area | Technologies |
 |---|---|
 | Languages | C#, Python, Dart, SQL, JavaScript, TypeScript |
-| Backend | ASP.NET Core Web API, Entity Framework Core, Flask, REST, JWT |
-| Databases | MySQL, SQLite (SQLCipher), relational schema design, transactions |
+| Backend & Edge | ASP.NET Core Web API, Entity Framework Core, Flask, Cloudflare Workers, REST, JWT |
+| Databases & Storage | MySQL, SQLite (SQLCipher), Cloudflare D1, Cloudflare R2, relational schema design, transactions |
 | Frontend | Vue 3, HTML, CSS, Jinja2, Bootstrap |
 | Mobile & Desktop | Flutter (Android, Windows), Riverpod, Kotlin, Win32 C++ |
 | Testing | xUnit, Python unittest, Flutter test, Node.js test runner, integration testing with MySQL |
