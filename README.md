@@ -13,7 +13,7 @@ Junior software engineer based in Niš, Serbia, focused on building reliable web
 
 ## Selected projects
 
-**[Roknik](https://github.com/DimitrijeJovic/SubPulse)** *(formerly SubPulse)* · Flutter, Dart, SQLite (SQLCipher), Kotlin, Win32 C++, Cloudflare Workers  
+**[Roknik](https://github.com/DimitrijeJovic/Roknik)** *(formerly SubPulse)* · Flutter, Dart, SQLite (SQLCipher), Kotlin, Win32 C++, Cloudflare Workers  
 Offline-first tracker for subscriptions, variable monthly bills, and custom reminders on Android (`arm64-v8a`) and Windows built from a single codebase. Uses a locally encrypted SQLite database (AES-256 via SQLite3MultipleCiphers) with 6 tested schema versions, Android Keystore and Windows DPAPI key storage, Argon2id PIN lock, multi-currency conversion (EUR, USD, RSD), early payment tracking, custom category filters, a 175-service catalog, native 60/120 Hz Android support, encrypted `.subvault` backups, and a private Cloudflare Workers, R2, and D1 update and feedback pipeline with SHA-256 verification. Covered by 413 automated unit, widget, cryptography, and migration tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
 
 **[AIspit](https://github.com/DimitrijeJovic/aispit-academic-platform)** · Python, Flask, MySQL · bachelor's thesis  
