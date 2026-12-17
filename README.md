@@ -16,6 +16,15 @@ Junior software engineer based in Niš, Serbia, focused on building reliable web
 **[Roknik](https://github.com/DimitrijeJovic/Roknik)** *(formerly SubPulse)* · Flutter, Dart, SQLite (SQLCipher), Kotlin, Win32 C++, Cloudflare Workers  
 Offline-first tracker for subscriptions, variable monthly bills, and custom reminders on Android (`arm64-v8a`) and Windows built from a single codebase. Uses a locally encrypted SQLite database (AES-256 via SQLite3MultipleCiphers) with 8 tested schema versions, Android Keystore and Windows DPAPI key storage, Argon2id PIN lock, multi-currency conversion (EUR, USD, RSD with NBS and 10 Serbian bank rate profiles), payment history with notes and MediaStore receipt attachments, quick recurring reminders (daily, weekday, yearly), custom category filters, a 234-service catalog with A–Z index, native 60/120 Hz Android support, encrypted `.subvault` backups, and a private Cloudflare Workers, R2, and D1 update, feedback, and admin pipeline with SHA-256 verification. Covered by 434 automated unit, widget, cryptography, and migration tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
 
+**[Trošnik](https://github.com/DimitrijeJovic/Trosnik)** · Flutter, Dart, SQLite (SQLCipher), ML Kit OCR, Kotlin, Cloudflare Workers  
+Offline-first, encrypted Serbian fiscal receipt scanner and spending tracker for Android (`arm64-v8a`). Scans `suf.purs.gov.rs` QR codes, NFC links, paper receipts via on-device ML Kit OCR, and retail barcodes, normalizes POS item names, tracks per-item price history across stores with OKLCH spend-share charts, monthly budgets, warranties, and refund detection, and stores all data in an AES-256 SQLCipher database with Android Keystore key wrapping, Argon2id PIN/biometric lock, encrypted `.trosvault` backups, and SHA-256 verified private OTA updates. Covered by 52 automated tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
+
+**[Zvuknik](https://github.com/DimitrijeJovic/Zvuknik)** · Kotlin, Jetpack Compose, AndroidX Media3, SQLite, Cloudflare Workers  
+Offline-first native Android audio and video player (`arm64-v8a`, ~3.87 MB release APK) featuring 11 Now Playing layouts, 10 animated seekbar styles, a zero-permission PCM beat-reactive engine (`BaseAudioProcessor`), Pro Audio DSP (10-band equalizer, brick-wall limiter, bass boost, independent speed and pitch), an integrated video player with PiP and gesture HUDs, HD image/GIF artwork framing, lossless audio cutter, local SQLite persistence (`v1`–`v5` migrations), and SHA-256 verified private OTA updates. Covered by 16 JUnit tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
+
+**[Beleznik](https://github.com/DimitrijeJovic/Beleznik)** · Kotlin, Jetpack Compose, SQLite (FTS5), AlarmManager, Cloudflare Workers  
+Offline-first native Android notes app and 00:00–24:00 daily planner (`arm64-v8a`, ~3.33 MB release APK) for 60/120 Hz devices. Combines a rich block editor (headings, checklists, interactive tables, custom HSL/HEX color pickers for notes/text/highlights, paper templates, finger-drawing canvas, EXIF/GPS-stripped photo attachments, PDF export, 50-step Undo/Redo), 10 note view styles and 8 sticky fastener styles, diacritic-insensitive bundled SQLite FTS5 search (`PRAGMA secure_delete=ON`), a 24-hour swipeable day-schedule planner with auto-advancing digital time picker, Sticky Stack mode, Note ↔ Planner linking, exact local reminders, `FLAG_SECURE` screen protection, 100% offline toggle, and SHA-256 verified private OTA updates. Covered by 75 JUnit tests. The repository contains documentation and watermarked preview screenshots only; the source code and builds are not published.
+
 **[AIspit](https://github.com/DimitrijeJovic/aispit-academic-platform)** · Python, Flask, MySQL · bachelor's thesis  
 Online exam and assignment-submission platform, designed and developed for my bachelor's thesis. Four user roles (administrator, professor, assistant, student), a Flask application split into four role-based modules, and a normalised 23-table MySQL schema. Deployed and publicly accessible, but not currently in active use. The repository contains the documentation, database design and screenshots; the source code is not published.
 
@@ -32,12 +41,12 @@ Educational fan-made restoration of a discontinued Flash game, started from a co
 
 | Area | Technologies |
 |---|---|
-| Languages | C#, Python, Dart, SQL, JavaScript, TypeScript |
+| Languages | C#, Python, Kotlin, Dart, SQL, JavaScript, TypeScript |
 | Backend & Edge | ASP.NET Core Web API, Entity Framework Core, Flask, Cloudflare Workers, REST, JWT |
-| Databases & Storage | MySQL, SQLite (SQLCipher), Cloudflare D1, Cloudflare R2, relational schema design, transactions |
+| Databases & Storage | MySQL, SQLite (SQLCipher, FTS5), Cloudflare D1, Cloudflare R2, relational schema design, transactions |
 | Frontend | Vue 3, HTML, CSS, Jinja2, Bootstrap |
-| Mobile & Desktop | Flutter (Android, Windows), Riverpod, Kotlin, Win32 C++ |
-| Testing | xUnit, Python unittest, Flutter test, Node.js test runner, integration testing with MySQL |
+| Mobile & Desktop | Kotlin & Jetpack Compose, Flutter (Android, Windows), Riverpod, AndroidX Media3, Win32 C++ |
+| Testing | xUnit, JUnit, Python unittest, Flutter test, Node.js test runner, integration testing with MySQL |
 | Tools | Git, GitHub, Swagger / OpenAPI |
 
 Also studied during coursework: C and Java.
