@@ -62,7 +62,7 @@ Also studied during coursework: C and Java.
 
 ## How I use AI tools
 
-I use AI coding assistants (Claude Code) in development. I set the requirements and the data model, make the key decisions, and verify the result with tests that I first check can fail. Each repository's README states where AI assistance was used.
+I use AI coding assistants and models in development: Claude Code, Google Gemini models, OpenAI models, and other types of AI models, chosen for the task at hand. I set the requirements and the data model, make the key decisions, and verify the result with tests that I first check can fail. Each repository's README states where AI assistance was used.
 
 ## Contact
 
