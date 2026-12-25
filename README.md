@@ -13,6 +13,15 @@
   <a href="https://the-dark-gallery.pages.dev"><img src="https://img.shields.io/badge/The%20Dark%20Gallery-Visit%20live-a78b5f?style=for-the-badge&labelColor=141414" alt="Portfolio, The Dark Gallery: visit the live site"></a>
 </p>
 
+<p align="center">
+  <a href="https://the-dark-gallery.pages.dev"><img src="assets/the-dark-gallery.webp" width="100%" alt="The glass doors of The Dark Gallery, half open, with the button Push to enter. The picture leads to the live site."></a>
+</p>
+
+<p align="center">
+  <b><a href="https://the-dark-gallery.pages.dev">Enter The Dark Gallery at the-dark-gallery.pages.dev</a></b><br>
+  <sub>My portfolio is a 3D museum in the browser. Thirteen projects hang there as living paintings, each with its own case study.<br>There is nothing to install, and phones get a photographic tour.</sub>
+</p>
+
 I build web applications, Android apps and the databases behind them. I value clear, layered architecture, secure access control, data consistency and thorough testing.
 
 - **Backend:** ASP.NET Core and Flask, REST APIs, real-time messaging, relational database design in MySQL and PostgreSQL
@@ -70,11 +79,25 @@ I build web applications, Android apps and the databases behind them. I value cl
 
 <sub>The table shows what I build my projects with, this line what I covered in my coursework.</sub>
 
+## Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DimitrijeJovic/DimitrijeJovic/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DimitrijeJovic/DimitrijeJovic/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/DimitrijeJovic/DimitrijeJovic/output/github-snake.svg" width="100%" alt="A snake eats its way through the contribution graph of Dimitrije Jović">
+  </picture>
+</p>
+
 ## Projects
 
 Every number below comes from the README of the linked repository. The source code of Millionaire City HTML5, WatchSphere and the Clinic Management System is public. The other repositories are showcases with documentation and preview images, without source code or builds.
 
 ### Web platforms
+
+**[The Dark Gallery](https://github.com/DimitrijeJovic/PortfolioSiteGallery)** · **108 tests** · [visit the live site](https://the-dark-gallery.pages.dev)<br>
+This portfolio as an interactive 3D museum with six rooms, living paintings of thirteen projects and light calculated in Blender Cycles. An Editorial Mode shows the same rooms as photographs, and everything is available in English and Serbian.<br>
+`TypeScript` `React` `Three.js` `GLSL` `Blender` `Python` `Tailwind CSS` `Cloudflare Pages`
 
 **[BoxFit 3D](https://github.com/DimitrijeJovic/BoxFit-3D)** · **219 tests** · team hackathon project<br>
 Packs an order in 3D and chooses the cheapest carton that meets the EU limit of 50% empty space. A fleet audit replays up to 25,000 orders and recommends the carton sizes a warehouse is missing.<br>
@@ -143,16 +166,6 @@ Scans Serbian fiscal receipts by QR code, NFC or on-device OCR, and follows the 
 **[Millionaire City HTML5](https://github.com/DimitrijeJovic/millionaire-city-html5)** · **339 tests**<br>
 An educational, fan-made restoration and reimplementation of the discontinued Digital Chocolate Flash city-builder, started from a community rebuild. The simulation runs in fixed steps, separate from rendering, and saves migrate through seven versions. The original game and its assets belong to their rights holders and are not included in the repository.<br>
 `TypeScript` `Phaser 3` `Electron` `Node.js` `Python`
-
-## Contributions
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DimitrijeJovic/DimitrijeJovic/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DimitrijeJovic/DimitrijeJovic/output/github-snake.svg">
-    <img src="https://raw.githubusercontent.com/DimitrijeJovic/DimitrijeJovic/output/github-snake.svg" width="100%" alt="A snake eats its way through the contribution graph of Dimitrije Jović">
-  </picture>
-</p>
 
 ## Education
 
