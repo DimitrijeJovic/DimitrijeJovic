@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://the-dark-gallery.pages.dev"><img src="assets/the-dark-gallery.webp" width="100%" alt="The glass doors of The Dark Gallery, half open, with the button Push to enter. The picture leads to the live site."></a>
+  <a href="https://the-dark-gallery.pages.dev"><img src="assets/the-dark-gallery-doors.webp" width="100%" alt="The closed glass doors of The Dark Gallery, with its name on the glass and the button Push to enter. The picture leads to the live site."></a>
 </p>
 
 <p align="center">
