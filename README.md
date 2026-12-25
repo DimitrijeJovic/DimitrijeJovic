@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="mailto:jovicdimitrije001@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-a78b5f?style=for-the-badge&labelColor=141414" alt="Email: jovicdimitrije001@gmail.com"></a>
-  <img src="https://img.shields.io/badge/The%20Dark%20Gallery-Live%20soon-3a342c?style=for-the-badge&labelColor=141414" alt="Portfolio, The Dark Gallery: live soon">
+  <a href="https://the-dark-gallery.pages.dev"><img src="https://img.shields.io/badge/The%20Dark%20Gallery-Visit%20live-a78b5f?style=for-the-badge&labelColor=141414" alt="Portfolio, The Dark Gallery: visit the live site"></a>
 </p>
 
 I build web applications, Android apps and the databases behind them. I value clear, layered architecture, secure access control, data consistency and thorough testing.
