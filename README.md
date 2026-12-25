@@ -66,7 +66,9 @@ I build web applications, Android apps and the databases behind them. I value cl
   </tr>
 </table>
 
-Studied in coursework only: C and Java.
+**Studied at university:** Python, Python Flask, HTML, CSS, Java, JavaScript, PHP, C, C#, MySQL, MongoDB, .NET, Vue.js
+
+<sub>The table shows what I build my projects with, this line what I covered in my coursework.</sub>
 
 ## Projects
 
@@ -157,6 +159,8 @@ An educational, fan-made restoration and reimplementation of the discontinued Di
 - **Master's studies, Information Technologies and Systems** (since October 2026), Academy of Applied Technical and Preschool Studies Niš
 - **Undergraduate applied studies, Modern Computer Technologies** (completed September 2026, average grade 9.50 / 10), Academy of Applied Technical and Preschool Studies Niš, Niš Department
 
-## How I use AI tools
+## How I build and use AI tools
 
-I use AI coding assistants and models in development: Claude Code, Google Gemini models, OpenAI models, and other types of AI models, chosen for the task at hand. I set the requirements and the data model, make the key decisions, and verify the result with tests that I first check can fail. Each repository's README states where AI assistance was used.
+I love building practical applications that solve real problems and make everyday tasks easier.
+
+I create them with an AI-assisted, vibe-coded workflow that combines Claude, Claude Code, Google AI, OpenAI ChatGPT and various other proprietary and open-source AI models, chosen for the task at hand. The idea, the requirements, the architecture and the data model are mine, and I test and verify the final result myself.
