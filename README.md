@@ -9,7 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/dimitrije-jovic-7b7a8a410/"><img src="https://img.shields.io/badge/LinkedIn-Dimitrije%20Jovi%C4%87-a78b5f?style=for-the-badge&labelColor=141414" alt="LinkedIn: Dimitrije Jović"></a>
   <a href="mailto:jovicdimitrije001@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20to%20me-a78b5f?style=for-the-badge&labelColor=141414" alt="Email: jovicdimitrije001@gmail.com"></a>
   <img src="https://img.shields.io/badge/The%20Dark%20Gallery-Live%20soon-3a342c?style=for-the-badge&labelColor=141414" alt="Portfolio, The Dark Gallery: live soon">
 </p>
@@ -75,10 +74,6 @@ Every number below comes from the README of the linked repository. The source co
 
 ### Web platforms
 
-**[Družnik](https://github.com/DimitrijeJovic/Druznik)** · **665 tests**<br>
-A private, self-hosted messaging and social feed platform for a close circle of friends. A native Android client talks to an ASP.NET Core server over SignalR, membership works by single-use invite codes, and a separate admin panel cannot be reached from public traffic.<br>
-`Kotlin` `Jetpack Compose` `ASP.NET Core (.NET 10)` `SignalR` `PostgreSQL` `Docker`
-
 **[BoxFit 3D](https://github.com/DimitrijeJovic/BoxFit-3D)** · **219 tests** · team hackathon project<br>
 Packs an order in 3D and chooses the cheapest carton that meets the EU limit of 50% empty space. A fleet audit replays up to 25,000 orders and recommends the carton sizes a warehouse is missing.<br>
 `TypeScript` `React` `Three.js` `Node.js` `Express` `PostgreSQL` `Selenium`
@@ -101,13 +96,25 @@ Role- and relationship-based access to records for administrators, doctors and n
 
 ### Android and desktop apps
 
-<p>
-  <a href="https://github.com/DimitrijeJovic/Roknik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Roknik/main/screenshots/icon.png" width="52" height="52" alt="Roknik"></a>&nbsp;
-  <a href="https://github.com/DimitrijeJovic/Beleznik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Beleznik/main/screenshots/icon.png" width="52" height="52" alt="Beleznik"></a>&nbsp;
-  <a href="https://github.com/DimitrijeJovic/Skidnik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Skidnik/main/screenshots/icon.png" width="52" height="52" alt="Skidnik"></a>&nbsp;
-  <a href="https://github.com/DimitrijeJovic/Zvuknik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Zvuknik/main/screenshots/icon.png" width="52" height="52" alt="Zvuknik"></a>&nbsp;
-  <a href="https://github.com/DimitrijeJovic/Trosnik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Trosnik/main/screenshots/icon.png" width="52" height="52" alt="Trošnik"></a>
-</p>
+<table>
+  <tr>
+    <td align="center" valign="top"><sub><b>Družnik</b></sub><br><a href="https://github.com/DimitrijeJovic/Druznik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Druznik/main/screenshots/mobile-group-chat-dark.png" width="92" alt="Družnik, group chat with a video, reactions and replies"></a></td>
+    <td align="center" valign="top"><sub><b>Štednik</b></sub><br><a href="https://github.com/DimitrijeJovic/Stednik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Stednik/main/docs/pocetna.png" width="92" alt="Štednik, start page with categories, fuel prices and offers"></a></td>
+    <td align="center" valign="top"><sub><b>Roknik</b></sub><br><a href="https://github.com/DimitrijeJovic/Roknik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Roknik/main/screenshots/mobile-overview-dark.png" width="92" alt="Roknik, overview of subscriptions and bills"></a></td>
+    <td align="center" valign="top"><sub><b>Beleznik</b></sub><br><a href="https://github.com/DimitrijeJovic/Beleznik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Beleznik/main/screenshots/mobile-notes.png" width="92" alt="Beleznik, list of notes"></a></td>
+    <td align="center" valign="top"><sub><b>Skidnik</b></sub><br><a href="https://github.com/DimitrijeJovic/Skidnik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Skidnik/main/screenshots/mobile-home.png" width="92" alt="Skidnik, start page of the downloader"></a></td>
+    <td align="center" valign="top"><sub><b>Zvuknik</b></sub><br><a href="https://github.com/DimitrijeJovic/Zvuknik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Zvuknik/main/screenshots/mobile-now-playing.png" width="92" alt="Zvuknik, playback screen"></a></td>
+    <td align="center" valign="top"><sub><b>Trošnik</b></sub><br><a href="https://github.com/DimitrijeJovic/Trosnik"><img src="https://raw.githubusercontent.com/DimitrijeJovic/Trosnik/main/screenshots/mobile-overview-dark.png" width="92" alt="Trošnik, overview of spending"></a></td>
+  </tr>
+</table>
+
+**[Družnik](https://github.com/DimitrijeJovic/Druznik)** · **665 tests**<br>
+A private, self-hosted messaging and social feed platform for a close circle of friends. A native Android client talks to an ASP.NET Core server over SignalR, membership works by single-use invite codes, and a separate admin panel cannot be reached from public traffic.<br>
+`Kotlin` `Jetpack Compose` `ASP.NET Core (.NET 10)` `SignalR` `PostgreSQL` `Docker`
+
+**[Štednik](https://github.com/DimitrijeJovic/Stednik)** · price comparison for Serbia<br>
+Compares the prices of about 131,000 products from 53 stores and the BENU pharmacy network, and finds the cheapest store for a whole shopping list or the best split between two. The catalogue also works offline, and a separate section shows official fuel prices and nearby stations.<br>
+`Android` `Open data` `Bar code scanner` `Open Food Facts`
 
 **[Roknik](https://github.com/DimitrijeJovic/Roknik)** *(formerly SubPulse)* · **636 tests**<br>
 An encrypted tracker for subscriptions, bills and reminders on Android and Windows, built from one codebase. It has a catalogue of 247 services, 9 tested schema versions and conversion between EUR, USD and RSD.<br>
