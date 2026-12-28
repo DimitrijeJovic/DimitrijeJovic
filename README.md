@@ -95,7 +95,7 @@ Every number below comes from the README of the linked repository. The source co
 
 ### Web platforms
 
-**[The Dark Gallery](https://github.com/DimitrijeJovic/PortfolioSiteGallery)** · **108 tests** · [visit the live site](https://the-dark-gallery.pages.dev)<br>
+**[The Dark Gallery](https://github.com/DimitrijeJovic/PortfolioSiteGallery)** · **111 tests** · [visit the live site](https://the-dark-gallery.pages.dev)<br>
 This portfolio as an interactive 3D museum with six rooms, living paintings of thirteen projects and light calculated in Blender Cycles. An Editorial Mode shows the same rooms as photographs, and everything is available in English and Serbian.<br>
 `TypeScript` `React` `Three.js` `GLSL` `Blender` `Python` `Tailwind CSS` `Cloudflare Pages`
 
